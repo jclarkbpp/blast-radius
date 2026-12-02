@@ -1,7 +1,7 @@
 
 import { describe, it, expect } from "vitest";
-import { Game } from "../src/Game.js";
-import { Circle } from "../src/Circle.js";
+import { Game } from "../public/src/Game.js";
+import { Circle } from "../public/src/Circle.js";
 
 
 describe("Game", () => {

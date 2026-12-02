@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { Circle } from "../src/Circle.js";
+import { Circle } from "../public/src/Circle.js";
 
 describe("Circle", () => {
 
