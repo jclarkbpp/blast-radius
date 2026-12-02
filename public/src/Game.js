@@ -28,12 +28,17 @@ export class Game {
             return;
         }
         
+        const colours = [
+            "#4ECDC4", // Cyan
+            "#FF6B6B", // Coral
+            "#FFD166"  // Gold
+        ];
+
         for (let i = 0; i < this.maxCircles; i++) {
             const x = Math.random() * this.width;
             const y = Math.random() * this.height;
 
-            const colour = "#" +
-                Math.floor(Math.random() * 16777215).toString(16);
+            const colour = colours[Math.floor(Math.random() * colours.length)];
 
             this.circles.push(new Circle(x, y, colour));
         }
