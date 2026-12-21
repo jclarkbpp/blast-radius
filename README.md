@@ -1,3 +1,4 @@
+```mermaid
 flowchart LR
   A[Feature branch] --> B[Pull request]
   B --> C[CI: tests, lint, audit]
@@ -10,3 +11,4 @@ flowchart LR
   S --> L[Live site]
   G[Grafana] -. monitors .-> L
   TF[Terraform apply, run locally] -. creates .-> L
+```
