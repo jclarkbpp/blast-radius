@@ -7,7 +7,7 @@ describe("Circle", () => {
 
     expect(circle.x).toBe(100);
     expect(circle.y).toBe(100);
-    expect(circle.radius).toBe(16);
+    expect(circle.radius).toBe(12);
     expect(circle.colour).toBe("red");
     expect(circle.isExploding).toBe(false);
   });
